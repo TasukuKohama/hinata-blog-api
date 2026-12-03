@@ -842,6 +842,17 @@
         ]
     },
     {
+        "id": "2026-12-02_12382",
+        "date": "2026-12-02",
+        "category": "テレビ",
+        "time": "24:15～",
+        "title": "テレビ朝日「AI大作戦」",
+        "url": "https://www.hinatazaka46.com/s/official/media/detail/12382?ima=0000",
+        "members": [
+            "平尾 帆夏"
+        ]
+    },
+    {
         "id": "2026-12-03_12122",
         "date": "2026-12-03",
         "category": "ラジオ",
@@ -887,6 +898,30 @@
         ]
     },
     {
+        "id": "2026-12-04_12453",
+        "date": "2026-12-04",
+        "category": "配信",
+        "time": "21:00～",
+        "title": "ABEMA「カンニング竹山のイチバン研究所」",
+        "url": "https://www.hinatazaka46.com/s/official/media/detail/12453?ima=0000",
+        "members": [
+            "平尾 帆夏",
+            "宮地 すみれ"
+        ]
+    },
+    {
+        "id": "2026-12-04_12452",
+        "date": "2026-12-04",
+        "category": "配信",
+        "time": "21:30～",
+        "title": "ABEMA「しくじり先生 俺みたいになるな!!」",
+        "url": "https://www.hinatazaka46.com/s/official/media/detail/12452?ima=0000",
+        "members": [
+            "平尾 帆夏",
+            "宮地 すみれ"
+        ]
+    },
+    {
         "id": "2026-12-04_11487",
         "date": "2026-12-04",
         "category": "ラジオ",
@@ -920,6 +955,17 @@
         ]
     },
     {
+        "id": "2026-12-05_12454",
+        "date": "2026-12-05",
+        "category": "テレビ",
+        "time": "9:30～14:00",
+        "title": "TBS「王様のブランチ」",
+        "url": "https://www.hinatazaka46.com/s/official/media/detail/12454?ima=0000",
+        "members": [
+            "髙橋 未来虹"
+        ]
+    },
+    {
         "id": "2026-12-06_12254",
         "date": "2026-12-06",
         "category": "ミート＆グリート",
@@ -927,6 +973,17 @@
         "title": "18thシングル『イチャイチャ虫』発売記念 forTUNE meets オンラインミート＆グリート（個別トーク会）",
         "url": "https://www.hinatazaka46.com/s/official/media/detail/12254?ima=0000",
         "members": []
+    },
+    {
+        "id": "2026-12-06_12455",
+        "date": "2026-12-06",
+        "category": "テレビ",
+        "time": "18:30～",
+        "title": "テレビ東京「世界中のカメラが捉えた衝撃的瞬間TOP40」",
+        "url": "https://www.hinatazaka46.com/s/official/media/detail/12455?ima=0000",
+        "members": [
+            "金村 美玖"
+        ]
     },
     {
         "id": "2026-12-06_9892",
@@ -996,6 +1053,17 @@
         "title": "「ひなくり2026」",
         "url": "https://www.hinatazaka46.com/s/official/media/detail/12342?ima=0000",
         "members": []
+    },
+    {
+        "id": "2026-12-09_12456",
+        "date": "2026-12-09",
+        "category": "テレビ",
+        "time": "24:15～",
+        "title": "テレビ朝日「AI大作戦」",
+        "url": "https://www.hinatazaka46.com/s/official/media/detail/12456?ima=0000",
+        "members": [
+            "平尾 帆夏"
+        ]
     },
     {
         "id": "2026-12-10_12342",
