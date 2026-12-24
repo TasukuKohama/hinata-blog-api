@@ -1453,17 +1453,6 @@
         "members": []
     },
     {
-        "id": "2026-12-24_12122",
-        "date": "2026-12-24",
-        "category": "ラジオ",
-        "time": "24:00～",
-        "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
-        "url": "https://www.hinatazaka46.com/s/official/media/detail/12122?ima=0000",
-        "members": [
-            "正源司 陽子"
-        ]
-    },
-    {
         "id": "2026-12-25_5192",
         "date": "2026-12-25",
         "category": "雑誌",
@@ -1631,16 +1620,5 @@
         "title": "TBS「CDTVライブ！ライブ！年越しカウントダウンFes.２０２５→２０２６」",
         "url": "https://www.hinatazaka46.com/s/official/media/detail/12517?ima=0000",
         "members": []
-    },
-    {
-        "id": "2026-12-31_12122",
-        "date": "2026-12-31",
-        "category": "ラジオ",
-        "time": "24:00～",
-        "title": "ニッポン放送「日向坂46・正源司陽子のオールナイトニッポンX(クロス)」",
-        "url": "https://www.hinatazaka46.com/s/official/media/detail/12122?ima=0000",
-        "members": [
-            "正源司 陽子"
-        ]
     }
 ]
